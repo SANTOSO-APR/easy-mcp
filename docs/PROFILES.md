@@ -6,7 +6,7 @@ Stored in `~/.easy-mcp/profiles.json` with 6 hot-switchable built-in profiles pl
 
 - **`Default`** — File Read/Write, Git, Web, Workflow (`batch_read`, `batch`), and Shell/Presets (subject to global toggles).
 - **`C# / .NET`** — Structured `shell: false` tools: `dotnet_build`, `dotnet_test`, `dotnet_format`, `dotnet_project`.
-- **`Rust / Cargo`** — Structured `shell: false` tools: `cargo_check`, `cargo_build`, `cargo_test`, `cargo_lint`.
+- **`Rust / Cargo`** — Structured `shell: false` tools: `cargo_check`, `cargo_build`, `cargo_test`, `cargo_lint`, plus `rust_symbols` and `rust_diagnostics` when `rust-analyzer` is installed and available on `PATH`.
 - **`Node.js / TS`** — Structured `shell: false` tools: `node_script` (strictly allowlisted to `package.json` `scripts`), `node_test`, `node_typecheck`.
 - **`Python`** — Structured `shell: false` tools: `python_test` (`pytest`), `python_lint` (`ruff`), `python_typecheck` (`pyright`/`mypy`) with configurable system or `.venv` Python path.
 - **`CLI Sandbox`** — Allowlist specific local executables via the native file picker without enabling general Shell.

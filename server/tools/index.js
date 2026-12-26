@@ -34,6 +34,7 @@ const batchMod = require('./core/batch');
 // Language profile tool modules
 const dotnetMod = require('./profiles/dotnet');
 const cargoMod = require('./profiles/cargo');
+const rustAnalyzerMod = require('./profiles/rust-analyzer');
 const nodeMod = require('./profiles/node');
 const pythonMod = require('./profiles/python');
 
@@ -42,7 +43,7 @@ const byName = new Map();
 for (const mod of [
   fileReadMod, fileWriteMod, fileEditMod, searchMod, shellMod, projectMod,
   gitMod, webMod, cliMod, batchMod,
-  dotnetMod, cargoMod, nodeMod, pythonMod
+  dotnetMod, cargoMod, rustAnalyzerMod, nodeMod, pythonMod
 ]) {
   for (const spec of mod.tools) {
     byName.set(spec.name, spec);
@@ -58,6 +59,7 @@ const ORDERED_TOOL_NAMES = [
   'fetch_url', 'run_preset', 'set_project',
   'dotnet_build', 'dotnet_test', 'dotnet_format', 'dotnet_project',
   'cargo_check', 'cargo_build', 'cargo_test', 'cargo_lint',
+  'rust_symbols', 'rust_diagnostics',
   'node_script', 'node_test', 'node_typecheck',
   'python_test', 'python_lint', 'python_typecheck',
   'batch', 'batch_read', 'available_paths', 'execute'

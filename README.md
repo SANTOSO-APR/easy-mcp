@@ -82,3 +82,7 @@
 
 - MIT License. Copyright (c) 2026 Anh Phong. See [LICENSE](LICENSE).
 - Fork by [doc-shashank](https://github.com/doc-shashank). Only bug fixes from now on; new features go to [Ricogate MCP](https://github.com/doc-shashank/ricogate-mcp).
+
+## Gemini Web and Rust workflow
+
+See [docs/GEMINI_WEB_EASY_MCP_RUST.md](docs/GEMINI_WEB_EASY_MCP_RUST.md) for setup, quota-aware task routing, Easy MCP workspaces, and Rust tooling.
